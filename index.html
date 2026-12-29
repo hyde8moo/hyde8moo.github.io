@@ -73,10 +73,8 @@ article+article{margin-top:clamp(48px,5vw,76px)}
 dd{text-wrap:pretty}
 :lang(zh) dd{word-break:keep-all}
 .rows b{display:block;font-weight:500}
-#contact{margin-top:clamp(88px,11vw,168px);min-height:88vh;min-height:88svh;padding-block:clamp(80px,9vw,130px) 120px;grid-template-columns:minmax(0,1fr);align-content:space-between;background:#0a6148;color:#fff}
-#contact .act{color:#fff}
-#contact :focus-visible{outline-color:#fff}
-.mail{font-size:min(10vw,(100vw - 40px)/8.9,220px);line-height:1.2;font-weight:500;letter-spacing:-.045em;white-space:nowrap}
+#contact{padding-bottom:clamp(72px,9vw,136px)}
+.mail{font-size:clamp(26px,2.9vw,48px);line-height:1.2;font-weight:500;letter-spacing:-.025em;white-space:nowrap}
 .mail:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
 
 @media(max-width:760px){
@@ -89,7 +87,6 @@ dd{text-wrap:pretty}
   section{grid-template-columns:minmax(0,1fr)}
   h2{font-size:28px}
   h3{font-size:22px}
-  #contact{min-height:60vh;min-height:60svh;padding-bottom:72px}
   .rows>*{grid-template-columns:minmax(0,1fr);row-gap:2px}
 }
 @media(prefers-reduced-motion:reduce){.say button{transition:none}}
