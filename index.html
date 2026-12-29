@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shuang Li</title>
+<meta name="description" content="Shuang Li, PhD student in economics at Kobe University. Research on income inequality, distribution and intergenerational issues.">
+<link rel="canonical" href="https://hyde8moo.github.io/">
+<meta property="og:title" content="Shuang Li">
+<meta property="og:description" content="Shuang Li, PhD student in economics at Kobe University. Research on income inequality, distribution and intergenerational issues.">
+<meta property="og:url" content="https://hyde8moo.github.io/">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+SC:wght@400;500&display=swap">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fff,#0f0f0f);
+  --ink:light-dark(#111,#f0f0f0);
+  --soft:light-dark(#666,#a0a0a0);
+  --rest:light-dark(#757575,#8c8c8c);
+  --act:light-dark(#0a6148,#74c7a9);
+  --edge:max(20px,5vw);
+  --mid:clamp(23px,1.95vw,32px);
+  --latin:"Hanken Grotesk";
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.55 var(--latin),"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+:lang(en){font-family:var(--latin),sans-serif}
+:lang(zh){font-family:var(--latin),"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+:lang(ja){font-family:var(--latin),"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}
+:lang(zh) body,:lang(ja) body{line-height:1.8}
+::selection{background:var(--ink);color:var(--bg)}
+ul{list-style:none}
+h1,h2,h3{font-weight:500}
+button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:0;text-align:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--act);outline-offset:4px}
+
+.top{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;padding:44px var(--edge) 56px;display:flex;flex-direction:column}
+nav{display:flex;justify-content:flex-end;gap:32px}
+nav a{display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
+.say{align-self:flex-start;margin-block:auto;padding-block:56px;font-size:clamp(23px,2.35vw,40px);letter-spacing:-.025em}
+h1{font-size:clamp(52px,7vw,120px);line-height:1;letter-spacing:-.04em;margin-bottom:.5em}
+.say button{display:block;font-weight:500;line-height:1.2;padding-block:.16em;color:var(--rest);transition:color .35s ease-out;text-wrap:balance}
+.say button:not(:lang(en)){font-size:.9em;letter-spacing:0;line-height:1.33;word-break:keep-all}
+.say button:hover,.say button[aria-pressed=true]{color:var(--ink)}
+#fan{position:absolute;z-index:-1;right:var(--edge);bottom:160px;height:min(66svh,42vw,90vw - 490px,100svh - 320px);aspect-ratio:1;touch-action:pan-y pinch-zoom}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.foot p{max-width:33em;text-wrap:pretty}
+.foot p:lang(zh),.foot p:lang(ja){text-wrap:balance}
+.foot p:lang(ja),h3:lang(ja),dd:lang(ja){word-break:auto-phrase}
+
+.act{display:inline-flex;align-items:center;min-height:44px;color:var(--act);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
+.act:hover{text-decoration-thickness:2px}
+.foot .act{min-height:0;padding-block:8px;margin-bottom:-8px}
+
+section{padding:clamp(72px,9vw,136px) var(--edge) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:32px;row-gap:28px;align-items:first baseline}
+h2,h3{font-size:var(--mid);line-height:1.3;letter-spacing:-.015em}
+:lang(zh) h2,:lang(ja) h2,:lang(zh) h3:not([lang]),:lang(ja) h3:not([lang]){letter-spacing:0;line-height:1.45}
+h3{max-width:25em;text-wrap:balance}
+article+article{margin-top:clamp(48px,5vw,76px)}
+.meta,dt,.when{color:var(--soft)}
+.meta{margin-top:8px}
+.txt{margin-top:20px;max-width:38em;text-wrap:pretty}
+.acts{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:12px}
+.rows{display:grid;row-gap:28px}
+.rows>*{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);column-gap:32px}
+dd{text-wrap:pretty}
+:lang(zh) dd{word-break:keep-all}
+.rows b{display:block;font-weight:500}
+#contact{margin-top:clamp(88px,11vw,168px);min-height:88vh;min-height:88svh;padding-block:clamp(80px,9vw,130px) 120px;grid-template-columns:minmax(0,1fr);align-content:space-between;background:#0a6148;color:#fff}
+#contact .act{color:#fff}
+#contact :focus-visible{outline-color:#fff}
+.mail{font-size:min(10vw,(100vw - 40px)/8.9,220px);line-height:1.2;font-weight:500;letter-spacing:-.045em;white-space:nowrap}
+.mail:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
+
+@media(max-width:760px){
+  .top{padding-block:16px 36px}
+  nav{justify-content:flex-start;gap:28px}
+  .say{padding-bottom:28px}
+  .say button{padding-block:.3em}
+  #fan{position:static;height:auto;width:min(78%,420px);margin:0 0 32px auto}
+  .foot{flex-direction:column;align-items:flex-start;gap:20px}
+  section{grid-template-columns:minmax(0,1fr)}
+  h2{font-size:28px}
+  h3{font-size:22px}
+  #contact{min-height:60vh;min-height:60svh;padding-bottom:72px}
+  .rows>*{grid-template-columns:minmax(0,1fr);row-gap:2px}
+}
+@media(prefers-reduced-motion:reduce){.say button{transition:none}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <nav aria-label="Sections">
+    <a href="#research" data-t="hR">Research</a><a href="#education" data-t="hE">Education</a><a href="#contact" data-t="hC">Contact</a>
+  </nav>
+  <div class="say">
+    <h1 lang="en">Shuang Li</h1>
+    <div role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">PhD student in economics at Kobe University.</button>
+      <button type="button" data-lang="zh" lang="zh" aria-pressed="false">神户大学<wbr>经济学博士在读。</button>
+      <button type="button" data-lang="ja" lang="ja" aria-pressed="false">神戸大学大学院の<wbr>経済学博士課程に<wbr>在学中です。</button>
+    </div>
+  </div>
+  <canvas id="fan" aria-hidden="true"></canvas>
+  <div class="foot">
+    <p data-t="lead">My research is on income inequality and distribution, and on intergenerational issues in the course of economic development.</p>
+    <a class="act" href="mailto:hyde8mo@gmail.com">hyde8mo@gmail.com</a>
+  </div>
+</header>
+
+<main>
+<section id="research">
+  <h2 data-t="hR">Research</h2>
+  <div>
+    <article>
+      <h3 lang="en">Who Gains from the AI Boom? Superstar Suppliers and the Divergence between Foreign Sales and Exports</h3>
+      <p class="meta" data-t="m1">Working paper, December 2026</p>
+      <p class="txt" data-t="p1">A study of ten Chinese makers of optical modules, the parts that link AI servers, during the overseas AI investment boom. Two firms account for most of the growth in overseas revenue, and China’s export statistics capture less and less of it.</p>
+      <div class="acts">
+        <a class="act" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7706818" data-t="read">Read on SSRN</a>
+        <button class="act" type="button" id="cite" aria-live="polite" data-t="cite">Copy citation</button>
+      </div>
+    </article>
+    <article>
+      <h3 data-t="t2">Digital financial inclusion and the relative position of rural households in China</h3>
+      <p class="meta" data-t="m2">Master’s thesis</p>
+      <p class="txt" data-t="p2">Asks whose position changes as digital financial services spread through the countryside, using Peking University’s digital financial inclusion index and the China Family Panel Studies, 2014–2022.</p>
+    </article>
+  </div>
+</section>
+
+<section id="education">
+  <h2 data-t="hE">Education</h2>
+  <ul class="rows">
+    <li><span class="when" data-t="w1">From April 2027</span><span><b data-t="e1">Doctoral programme in economics</b><span data-t="s1">Graduate School of Economics, Kobe University</span></span></li>
+    <li><span class="when" data-t="w2">2025 to 2027</span><span><b data-t="e2">Master’s programme in economics</b><span data-t="s2">Graduate School of Economics, Kobe University</span></span></li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2 data-t="hS">Skills</h2>
+  <dl class="rows">
+    <div><dt data-t="k1">Methods</dt><dd data-t="v1">Event studies, triple differences, fixed-effects panels, randomization inference</dd></div>
+    <div><dt data-t="k2">Data</dt><dd data-t="v2">CSMAR firm data, Chinese customs statistics, China Family Panel Studies</dd></div>
+    <div><dt data-t="k3">Languages</dt><dd data-t="v3">Chinese (native), English (fluent), Japanese (studying for JLPT N1)</dd></div>
+  </dl>
+</section>
+
+<section id="contact">
+  <h2 data-t="hC">Contact</h2>
+  <div>
+    <a class="mail" href="mailto:hyde8mo@gmail.com">hyde8mo@gmail.com</a>
+    <div class="acts"><button class="act" type="button" id="mail" aria-live="polite" data-t="copyMail">Copy address</button></div>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const T={en:{},
+zh:{hR:'研究',hE:'教育',hC:'联系',hS:'技能',
+lead:'我研究收入不平等和分配，以及经济发展过程中的代际问题。',
+m1:'工作论文，2026 年 12 月',
+p1:'研究十家中国光模块厂商在海外 AI 投资热潮中的表现。光模块是连接 AI 服务器的部件。海外收入的增长大部分来自两家公司，而中国的出口统计能反映的部分越来越少。',
+read:'在 SSRN 阅读',cite:'复制引用',
+t2:'数字普惠金融与中国农村家庭的相对位置',m2:'硕士论文',
+p2:'数字金融服务在农村普及时，哪些家庭的位置发生了变化？论文使用北京大学数字普惠金融指数和 2014–2022 年中国家庭追踪调查（CFPS）数据。',
+w1:'2027 年 4 月起',e1:'经济学博士课程',s1:'神户大学大学院经济学研究科',
+w2:'2025 至 2027 年',e2:'经济学硕士课程',s2:'神户大学大学院经济学研究科',
+k1:'方法',v1:'事件研究、三重差分、固定效应面板模型、随机化推断',
+k2:'数据',v2:'CSMAR 企业数据、中国海关统计、中国家庭追踪调查',
+k3:'语言',v3:'中文（母语）、英语（流利）、日语（备考\u00a0N1）',copyMail:'复制邮箱'},
+ja:{hR:'研究',hE:'学歴',hC:'連絡先',hS:'スキル',
+lead:'所得の不平等と分配、そして経済発展の過程で生じる世代間の問題を研究しています。',
+m1:'ワーキングペーパー、2026年12月',
+p1:'AIサーバー同士をつなぐ部品である光モジュールの中国メーカー10社を対象に、海外のAI投資ブームの影響を分析しました。海外売上高の増加の大半は2社によるもので、その伸びは中国の輸出統計に次第に表れにくくなっています。',
+read:'SSRNで読む',cite:'引用をコピー',
+t2:'デジタル金融包摂と中国農村家計の相対的な位置',m2:'修士論文',
+p2:'デジタル金融サービスが農村に普及するとき、どの家計の位置が変わるのか。北京大学のデジタル金融包摂指数と、中国家庭追跡調査（CFPS）の2014〜2022年のデータを用いて分析しています。',
+w1:'2027年4月〜',e1:'経済学専攻 博士課程',s1:'神戸大学大学院経済学研究科',
+w2:'2025年〜2027年',e2:'経済学専攻 修士課程',s2:'神戸大学大学院経済学研究科',
+k1:'手法',v1:'イベントスタディ、三重差分法、固定効果パネルモデル、ランダム化推論',
+k2:'データ',v2:'CSMAR企業データ、中国税関統計、中国家庭追跡調査',
+k3:'言語',v3:'中国語（母語）、英語（流暢）、日本語（JLPT N1に向けて学習中）',copyMail:'アドレスをコピー'}};
+const done={en:'Copied',zh:'已复制',ja:'コピーしました'},fail={en:'Select and copy by hand',zh:'请手动选中复制',ja:'手動でコピーしてください'};
+const els=[...document.querySelectorAll('[data-t]')],lines=[...document.querySelectorAll('[data-lang]')];
+for(const e of els)T.en[e.dataset.t]=e.textContent;
+let lang='en';
+const setLang=l=>{lang=l;document.documentElement.lang=l;
+  for(const e of els)e.textContent=T[l][e.dataset.t];
+  for(const b of lines)b.setAttribute('aria-pressed',b.dataset.lang===l);
+  try{localStorage.setItem('lang',l)}catch{}};
+/* #en, #zh and #ja open the page in that language, so a link can carry it. */
+const fromHash=()=>{const h=location.hash.slice(1);if(Object.hasOwn(T,h)){setLang(h);return true}};
+for(const b of lines)b.addEventListener('click',()=>{setLang(b.dataset.lang);try{history.replaceState(null,'','#'+b.dataset.lang)}catch{}});
+addEventListener('hashchange',fromHash);
+if(!fromHash()){let s;try{s=localStorage.getItem('lang')}catch{}setLang(s&&Object.hasOwn(T,s)?s:'en')}
+const copy=(id,text)=>{const b=document.getElementById(id);let timer;b.addEventListener('click',async()=>{
+  let ok=true;try{await navigator.clipboard.writeText(text)}catch{ok=false}
+  b.textContent=(ok?done:fail)[lang];clearTimeout(timer);timer=setTimeout(()=>b.textContent=T[lang][b.dataset.t],1800)})};
+copy('cite','Li, Shuang (2026). “Who Gains from the AI Boom? Superstar Suppliers and the Divergence between Foreign Sales and Exports.” SSRN Working Paper No. 7706818. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7706818');
+copy('mail','hyde8mo@gmail.com');
+}
+/* The fan: every line is a Lorenz curve y = x^p; the green one follows the pointer. */
+{
+const header=document.getElementById('top'),fan=document.getElementById('fan'),act=document.querySelector('.act'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const N=26,REST=.46,P=u=>1+u*u*9,ease=t=>1-(1-t)**4;
+let open=0,at=REST,aim=REST,start=0,frame=0;
+const draw=()=>{const s=fan.clientWidth,d=devicePixelRatio||1;if(!s)return;
+  fan.width=fan.height=s*d;const g=fan.getContext('2d');g.scale(d,d);
+  const line=(p,c,w)=>{g.beginPath();for(let i=0;i<=90;i++){const x=i/90;g.lineTo(1+x*(s-2),s-1-x**p*(s-2))}g.strokeStyle=c;g.lineWidth=w;g.stroke()};
+  const ink=getComputedStyle(document.body).color;
+  for(let i=0;i<N;i++){g.globalAlpha=.62-.36*i/N;line(P(i/(N-1)*open),ink,.9)}
+  g.globalAlpha=1;line(P(at*open),getComputedStyle(act).color,3)};
+const step=n=>{start||=n;
+  if(calm.matches){open=1;at=aim=REST}else{open=ease(Math.min(1,(n-start)/1700));at+=(aim-at)*.12}
+  draw();if(open<1||Math.abs(aim-at)>.001)run()};
+const run=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(step)};
+header.addEventListener('pointermove',e=>{if(calm.matches)return;
+  const r=fan.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(r.bottom-e.clientY)/r.height;
+  if(x>.03&&x<.97&&y>.001&&y<1){aim=Math.sqrt(Math.min(1,Math.max(0,(Math.log(y)/Math.log(x)-1)/9)));run()}});
+header.addEventListener('pointerleave',()=>{aim=REST;run()});
+/* Redraw when the size, the theme or the motion setting changes. */
+addEventListener('resize',draw);
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+calm.addEventListener('change',run);
+run();
+}
+</script>
+</body>
+</html>
